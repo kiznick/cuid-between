@@ -2,9 +2,23 @@
     "name": "cuid-range",
     "version": "1.0.0",
     "description": "Generate and validate CUID between two bounds. Useful for order-preserving pagination keys, gap insertion, or sequence IDs.",
-    "keywords": ["cuid", "cuid2", "cuid-range", "cuid-between", "pagination", "typescript", "javascript", "nodejs"],
+    "keywords": [
+        "cuid",
+        "cuid2",
+        "cuid-range",
+        "cuid-between",
+        "pagination",
+        "typescript",
+        "javascript",
+        "nodejs"
+    ],
     "author": "Yoswaris Lawpaiboon <me@kiznick.me>",
     "license": "ISC",
+    "homepage": "https://github.com/kiznick/cuid-range",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/kiznick/cuid-range"
+    },
     "main": "./dist/index.js",
     "module": "./dist/index.mjs",
     "types": "./dist/index.d.ts",
