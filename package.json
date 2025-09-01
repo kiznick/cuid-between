@@ -1,0 +1,30 @@
+{
+    "name": "cuid-between",
+    "version": "1.0.0",
+    "description": "",
+    "keywords": [],
+    "author": "Yoswaris Lawpaiboon <me@kiznick.me>",
+    "license": "ISC",
+    "main": "./dist/index.js",
+    "module": "./dist/index.mjs",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "import": "./dist/index.mjs",
+            "require": "./dist/index.js"
+        }
+    },
+    "scripts": {
+        "dev": "tsup ./src/index.ts --format cjs,esm --dts --watch",
+        "build": "tsup ./src/index.ts --format cjs,esm --dts",
+        "test": "jest"
+    },
+    "devDependencies": {
+        "@types/jest": "^30.0.0",
+        "jest": "^30.1.2",
+        "ts-jest": "^29.4.1",
+        "tsup": "^8.4.0",
+        "typescript": "^5.9.2"
+    },
+    "packageManager": "pnpm@10.15.0"
+}
